@@ -168,5 +168,11 @@ const MENU = [
     ["banana-chocolate-shake","موز شکلات",0],
     ["mama-shake","ماماشیک",0]
  ]}
+    { id:"dessert", emoji:"🍰", title:"کیک و دسر", items:[
+    ["brownie-cake","کیک براونی",0],
+    ["pistachio-cake","کیک پسته",0],
+    ["carrot-cake","کیک هویج",0],
+    ["snickers-cake","کیک اسنیکرز",0]
+  ]},
 ];
   
