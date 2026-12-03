@@ -118,19 +118,20 @@ const MENU = [
     ["wings-drumsticks","بال و کتف سوخاری",575000,"۳ تا بال، ۳ تا کتف، سیب‌زمینی سرخ‌کرده، سالاد کلم، سس مخصوص"]
   ]},
   { id:"hot-drinks", emoji:"☕", title:"نوشیدنی گرم", items:[
-    ["espresso","اسپرسو",0],
-    ["americano","آمریکانو",0],
-    ["cortado","کورتادو",0],
-    ["cappuccino","کاپوچینو",0],
-    ["cafe-latte","کافه لاته",0],
-    ["flavored-latte","لاته",0,"کارامل، فندق، نارگیل"],
-    ["mocha","موکا",0],
-    ["persian-latte","پرشین لاته",0],
-    ["nescafe-milk","شیر نسکافه",0],
-    ["hot-chocolate","هات چاکلت",0],
-    ["chocolate-milk","شیرکاکائو",0],
-    ["masala","ماسالا",0],
-    ["karak","کرک",0]
+    ["espresso","16500اسپرسو",0],
+    ["espresso-singel","15000اسپرسو",0],
+    ["americano","19000آمریکانو",0],
+    ["cortado","19000کورتادو",0],
+    ["cappuccino","کاپوچینو",230000],
+    ["cafe-latte","27000کافه لاته",0],
+    ["flavored-latte","لاته",310000,"کارامل، فندق، نارگیل"],
+    ["mocha","موکا",280000],
+    ["persian-latte","31000پرشین لاته",0],
+    ["nescafe-milk","شیر نسکافه",270000],
+    ["hot-chocolate","29000هات چاکلت",0],
+    ["chocolate-milk","شیرکاکائو",250000],
+    ["masala","28000ماسالا",0],
+    ["karak","کرک",290000]
   ]},
   { id:"iced-drinks", emoji:"🧊", title:"آیس", items:[
     ["iced-americano","آمریکانو",0],
@@ -169,10 +170,10 @@ const MENU = [
     ["mama-shake","ماماشیک",0]
  ]},
     { id:"dessert", emoji:"🍰", title:"کیک و دسر", items:[
-    ["brownie-cake","کیک براونی",0],
-    ["pistachio-cake","کیک پسته",0],
-    ["carrot-cake","کیک هویج",0],
-    ["snickers-cake","کیک اسنیکرز",0]
+    ["brownie-cake","کیک براونی",330000],
+    ["pistachio-cake","کیک پسته",430000],
+    ["carrot-cake","25000کیک هویج",0],
+    ["snickers-cake","40000کیک اسنیکرز",0]
   ]},
 ];
   
