@@ -146,6 +146,15 @@ const MENU = [
     ["iced-chocolate","چاکلت",0],
     ["affogato","آفوگاتو",0]
   ]},
+    { id:"herbal-tea", emoji:"🍵", title:"دمنوش‌ها", items:[
+    ["classic-tea","چای کلاسیک",150000],
+    ["cardamom-saffron-tea","چای هل و زعفران",180000],
+    ["relax-herbal-tea","دمنوش آرامش",180000],
+    ["energy-herbal-tea","دمنوش انرژی",180000],
+    ["sour-tea","چای ترش",180000],
+    ["thyme-honey","آویشن عسل",180000],
+    ["health-herbal-tea","دمنوش سلامت",180000]
+  ]},
   { id:"juice", emoji:"🍊", title:"آب میوه", items:[
     ["orange-juice","آب پرتقال",0],
     ["pomegranate-juice","آب انار",0],
