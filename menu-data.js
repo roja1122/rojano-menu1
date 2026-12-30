@@ -147,7 +147,7 @@ const MENU = [
     ["baqlava-qazvin","باقلوا قزوین",150000],
     ["pro-peste","پروتئین بار پسته",180000],
     ["pro-fandogh","پروتئین بار فندق",230000],
-    ["pro-nargil","پروتئین بار نارگیل",250000],
+    ["pro-nargil","پروتئین بار نارگیل",250000]
   ]},
   { id:"iced-drinks", emoji:"🧊", title:"آیس", items:[
     ["iced-americano","آمریکانو",0],
@@ -187,12 +187,13 @@ const MENU = [
     ["tropical-smoothie","استوایی",290000]
   ]},
   { id:"shake", emoji:"🥛", title:"شیک", items:[
-    ["nutella-shake","نوتلا",0],
-    ["nutella-strawberry-shake","نوتلا توتفرنگی",0],
-    ["mascarpone-shake","ماسکاربری",0],
-    ["oreo-shake","اورئو",0],
-    ["banana-chocolate-shake","موز شکلات",0],
-    ["mama-shake","ماماشیک",0]
+    ["nutella-vanil","وانیل",290000],
+    ["nutella-shake","نوتلا",350000],
+    ["nutella-strawberry-shake","نوتلا توتفرنگی",370000],
+    ["mascarpone-shake","ماسکاربری",350000],
+    ["oreo-shake","اورئو",330000],
+    ["banana-chocolate-shake","موز شکلات",330000],
+    ["mama-shake","ماماشیک",290000]
  ]},
    
 ];
