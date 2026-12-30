@@ -174,17 +174,17 @@ const MENU = [
     ["watermelon-juice","آب هندوانه",220000]
   ]},
   { id:"mocktail", emoji:"🍹", title:"ماکتیل", items:[
-    ["lemonade","لیموناد",0],
-    ["mojito","موهیتو",0],
-    ["red-mojito","رد موهیتو",0],
-    ["white-summer","وایت سامر",0],
-    ["raspberry","رزبری",0]
+    ["lemonade","لیموناد",230000],
+    ["mojito","موهیتو",250000],
+    ["red-mojito","رد موهیتو",270000],
+    ["white-summer","وایت سامر",320000],
+    ["raspberry","رزبری",320000]
   ]},
   { id:"smoothie", emoji:"🥤", title:"اسموتی", items:[
-    ["pina-colada","پیناکولادا",0],
-    ["royal-smoothie","رویال",0],
-    ["pinat-smoothie","پینات",0],
-    ["tropical-smoothie","استوایی",0]
+    ["pina-colada","پیناکولادا",280000],
+    ["royal-smoothie","رویال",290000],
+    ["pinat-smoothie","پینات",290000],
+    ["tropical-smoothie","استوایی",290000]
   ]},
   { id:"shake", emoji:"🥛", title:"شیک", items:[
     ["nutella-shake","نوتلا",0],
